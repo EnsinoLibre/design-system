@@ -103,7 +103,7 @@ See `primitives/README.md` for the plain CSS component primitives (buttons, inpu
 
 ## Logo and brand usage
 
-Logo files live in the org's `.github` repo, under [`assets/`](https://github.com/ensinolibre/.github/tree/main/assets). A few basic rules when using them:
+Logo files live in the [`assets`](https://github.com/ensinolibre/assets) repo. A few basic rules when using them:
 
 - Keep clear space around the mark, don't crowd it with other text or elements.
 - Don't recolor it outside the approved teal (see the palette above).
