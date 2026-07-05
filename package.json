@@ -1,0 +1,30 @@
+{
+  "name": "@ensinolibre/design-system",
+  "version": "0.1.0",
+  "description": "EnsinoLibre design tokens (color, typography, spacing, elevation) and framework-agnostic CSS UI primitives.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ensinolibre/design-system.git"
+  },
+  "homepage": "https://github.com/ensinolibre/design-system#readme",
+  "bugs": {
+    "url": "https://github.com/ensinolibre/design-system/issues"
+  },
+  "files": [
+    "tokens/",
+    "primitives/",
+    "LICENSE",
+    "README.md"
+  ],
+  "main": "tokens/tokens.json",
+  "exports": {
+    "./tokens/tokens.css": "./tokens/tokens.css",
+    "./tokens/tokens.json": "./tokens/tokens.json",
+    "./primitives/button.css": "./primitives/button.css",
+    "./primitives/input.css": "./primitives/input.css",
+    "./primitives/card.css": "./primitives/card.css",
+    "./primitives/badge.css": "./primitives/badge.css",
+    "./package.json": "./package.json"
+  }
+}
