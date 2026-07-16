@@ -56,9 +56,13 @@
   --color-neutral-text-4: #55524a;
   --color-neutral-text-muted: #8a8578; /* muted / secondary text */
 
-  /* --- Danger, light mode (derived, warm-toned) --- */
-  --color-danger-bg-light: #f8dede;
-  --color-danger-fg-light: #7a1f1f;
+  /* --- Danger, light mode --- */
+  /* Derived to sit in the warm palette (bg shares the terracotta-100 /
+     gold-100 lightness band) while pushing the hue toward true red so it
+     reads unambiguously as an error state, not as the terracotta secondary
+     (#9e4a2c). fg on bg is ~7.7:1 (WCAG AAA). */
+  --color-danger-bg-light: #f6dcd6;
+  --color-danger-fg-light: #7f1e14;
 
   /* --- Semantic aliases: light mode (default) --- */
   --color-primary: var(--color-teal-500);
