@@ -56,12 +56,15 @@
   --color-neutral-text-4: #55524a;
   --color-neutral-text-muted: #8a8578; /* muted / secondary text */
 
-  /* --- Danger, light mode --- */
-  /* Derived to sit in the warm palette (bg shares the terracotta-100 /
-     gold-100 lightness band) while pushing the hue toward true red so it
-     reads unambiguously as an error state, not as the terracotta secondary
-     (#9e4a2c). fg on bg is ~7.7:1 (WCAG AAA). */
+  /* --- Danger, light mode ---
+   * Warm brick red on a warm blush: sits in the terracotta-100 / gold-100
+   * lightness band without the cool pink cast of the old placeholder, and
+   * reads as an error state rather than the terracotta secondary (#9e4a2c)
+   * — hue leans to true red, deeper and more saturated. The -strong step is
+   * a border/emphasis shade, mirroring the dark-mode -strong variant.
+   * Contrast: fg on bg 7.7:1, fg on surface-1 9.8:1 (WCAG AAA). */
   --color-danger-bg-light: #f6dcd6;
+  --color-danger-bg-light-strong: #eec3ba;
   --color-danger-fg-light: #7f1e14;
 
   /* --- Semantic aliases: light mode (default) --- */
